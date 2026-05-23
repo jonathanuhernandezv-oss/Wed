@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Ufredo Hernández Véliz</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #0f172a, #1e3a8a, #06b6d4);
+            color: white;
+            min-height: 100vh;
+        }
+
+        .container{
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+
+        .hero{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        }
+
+        .profile-img{
+            flex: 1;
+            min-width: 280px;
+            text-align: center;
+        }
+
+        .profile-img img{
+            width: 320px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 8px solid #00e5ff;
+            box-shadow: 0 0 30px #00e5ff;
+            filter: contrast(120%) saturate(150%) brightness(110%);
+            transition: 0.4s;
+        }
+
+        .profile-img img:hover{
+            transform: scale(1.05);
+        }
+
+        .hero-text{
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .hero-text h1{
+            font-size: 48px;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .hero-text h2{
+            color: #00e5ff;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .hero-text p{
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .section{
+            margin-top: 35px;
+            background: rgba(255,255,255,0.08);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        .section h3{
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #00e5ff;
+            border-left: 6px solid #00e5ff;
+            padding-left: 12px;
+        }
+
+        ul{
+            padding-left: 25px;
+        }
+
+        li{
+            margin-bottom: 15px;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .highlight{
+            color: #7dd3fc;
+            font-weight: bold;
+        }
+
+        footer{
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            font-size: 16px;
+            background: rgba(0,0,0,0.25);
+        }
+
+        @media(max-width: 768px){
+
+            .hero{
+                text-align:center;
+            }
+
+            .hero-text h1{
+                font-size: 34px;
+            }
+
+            .hero-text h2{
+                font-size: 22px;
+            }
+
+            .profile-img img{
+                width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <section class="hero">
+
+            <div class="profile-img">
+                <!-- Reemplaza "foto.jpg" con el nombre real de tu imagen -->
+                <img src="WhatsApp Image 2026-05-22 at 21.09.56.jpeg" alt="Jonathan Hernández">
+            </div>
+
+            <div class="hero-text">
+                <h1>Jonathan Ufredo Hernández Véliz</h1>
+
+                <h2>Jefe de Operaciones | Tecnólogo en Administración</h2>
+
+                <p>
+                    📍 Guayaquil, Ecuador
+                </p>
+
+                <br>
+
+                <p>
+                    Profesional con amplia experiencia en operaciones de infraestructura vial,
+                    liderazgo estratégico y gestión de talento humano. Especializado en la
+                    administración de estaciones de peaje, resolución de conflictos y optimización
+                    operativa bajo metodologías modernas de liderazgo empático y negociación
+                    ganar-ganar.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <h3>Perfil Profesional</h3>
+
+            <p style="font-size:18px; line-height:1.9;">
+                Profesional de la administración con aproximadamente dos décadas de sólida experiencia
+                en el sector de operaciones de infraestructura vial. Trayectoria ascendente demostrada
+                desde roles operativos hasta cargos de supervisión y jefatura en estaciones clave.
+                Especialista en gestión operativa, liderazgo de equipos, control de asistencia y
+                optimización de recursos. Destacada habilidad en el desarrollo de planes de contingencia,
+                protocolos operativos y guías procedimentales estandarizadas.
+            </p>
+        </section>
+
+        <section class="section">
+            <h3>Experiencia Laboral</h3>
+
+            <ul>
+                <li>
+                    <span class="highlight">OPEVIAL S.A.</span> – Jefe de Operaciones
+                    <br>
+                    Mayo 2006 – Presente
+                </li>
+
+                <li>
+                    Liderar y coordinar la gestión operativa integral de las estaciones
+                    de peaje de Daule, Guayas Norte, Chivería y El Pan.
+                </li>
+
+                <li>
+                    Supervisar y administrar personal operativo, asistencia y cálculo
+                    de horas extraordinarias.
+                </li>
+
+                <li>
+                    Diseñar protocolos de capacitación y manuales operativos para
+                    procesos de facturación manual y boletaje de emergencia.
+                </li>
+
+                <li>
+                    Mantener comunicación directa con Gerencia General para garantizar
+                    estándares de calidad y continuidad operativa.
+                </li>
+
+                <li>
+                    Aplicar estrategias de resolución de conflictos y liderazgo empático
+                    para fortalecer el clima laboral.
+                </li>
+
+                <li>
+                    Trayectoria previa en roles ascendentes como Operador de Peaje
+                    y Supervisor Operativo.
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h3>Formación Académica</h3>
+
+            <ul>
+                <li>
+                    <span class="highlight">
+                        Licenciatura en Administración de Empresas (En curso)
+                    </span>
+                    <br>
+                    Instituto Superior Tecnológico Bolivariano (ITB)
+                </li>
+
+                <li>
+                    Elegido Presidente de Curso en asignaturas como
+                    Investigación de Operaciones.
+                </li>
+
+                <li>
+                    <span class="highlight">Tecnólogo en Administración</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h3>Competencias y Capacitaciones</h3>
+
+            <ul>
+                <li>
+                    Gestión estratégica de talento humano y evaluaciones de desempeño.
+                </li>
+
+                <li>
+                    Desarrollo de protocolos de contingencia y manuales operativos.
+                </li>
+
+                <li>
+                    Liderazgo y negociación ganar-ganar.
+                </li>
+
+                <li>
+                    Capacitación en idioma Inglés.
+                </li>
+
+                <li>
+                    Certificaciones digitales y seminarios en Gestión Ambiental.
+                </li>
+
+                <li>
+                    Dominio de herramientas digitales:
+                    WPS Office, Microsoft Word, Outlook, CamScanner y Canva.
+                </li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 | Perfil Profesional de Jonathan Ufredo Hernández Véliz
+    </footer>
+
+</body>
+</html>
